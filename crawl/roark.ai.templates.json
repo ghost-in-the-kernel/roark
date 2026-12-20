@@ -1,0 +1,2764 @@
+{
+  "tool": "suite-builder",
+  "kind": "templates",
+  "version": 2,
+  "startUrl": "https://roark.ai/",
+  "origin": "https://roark.ai",
+  "pagesRead": 63,
+  "menu": [
+    {
+      "to": "https://roark.ai/agents",
+      "href": "/agents",
+      "spellings": [
+        "/agents#describe",
+        "/agents#stack",
+        "/agents#tools",
+        "/agents#phone"
+      ],
+      "text": "Overview",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "agents"
+    },
+    {
+      "to": "https://roark.ai/evals",
+      "href": "/evals",
+      "text": "Overview",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "evals"
+    },
+    {
+      "to": "https://roark.ai/product/simulation",
+      "href": "/product/simulation",
+      "text": "Simulation testing",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "product-simulation"
+    },
+    {
+      "to": "https://roark.ai/product/post-call-analysis",
+      "href": "/product/post-call-analysis",
+      "text": "Post-call analysis",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "product-post-call-analysis"
+    },
+    {
+      "to": "https://roark.ai/product/human-review",
+      "href": "/product/human-review",
+      "text": "Human review",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "product-human-review"
+    },
+    {
+      "to": "https://roark.ai/product/self-improvement",
+      "href": "/product/self-improvement",
+      "text": "Self-improvement",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "product-self-improvement"
+    },
+    {
+      "to": "https://roark.ai/industries/healthcare",
+      "href": "/industries/healthcare",
+      "text": "Healthcare",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "industry"
+    },
+    {
+      "to": "https://roark.ai/industries/finance",
+      "href": "/industries/finance",
+      "text": "Finance",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "industry"
+    },
+    {
+      "to": "https://roark.ai/industries/insurance",
+      "href": "/industries/insurance",
+      "text": "Insurance",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "industry"
+    },
+    {
+      "to": "https://roark.ai/industries/home-services",
+      "href": "/industries/home-services",
+      "text": "Home services",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "industry"
+    },
+    {
+      "to": "https://roark.ai/industries/real-estate",
+      "href": "/industries/real-estate",
+      "text": "Real estate",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "industry"
+    },
+    {
+      "to": "https://roark.ai/industries/hospitality",
+      "href": "/industries/hospitality",
+      "text": "Hospitality",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "industry"
+    },
+    {
+      "to": "https://roark.ai/industries/retail",
+      "href": "/industries/retail",
+      "text": "Retail",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "industry"
+    },
+    {
+      "to": "https://roark.ai/industries/customer-support",
+      "href": "/industries/customer-support",
+      "text": "Customer support",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "industry"
+    },
+    {
+      "to": "https://roark.ai/industries",
+      "href": "/industries",
+      "text": "All industries →",
+      "hidden": true,
+      "region": "header",
+      "trigger": {
+        "tag": "button",
+        "text": "Industries"
+      },
+      "seenOn": "https://roark.ai/",
+      "template": "industries"
+    },
+    {
+      "to": "https://roark.ai/build",
+      "href": "/build",
+      "text": "Built by Roark",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "build"
+    },
+    {
+      "to": "https://roark.ai/pricing",
+      "href": "/pricing",
+      "text": "Pricing",
+      "region": "header",
+      "seenOn": "https://roark.ai/",
+      "template": "pricing"
+    },
+    {
+      "to": "https://roark.ai/security",
+      "href": "/security",
+      "text": "Security",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "security"
+    },
+    {
+      "to": "https://roark.ai/partners",
+      "href": "/partners",
+      "text": "Partners",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "partners"
+    },
+    {
+      "to": "https://roark.ai/about",
+      "href": "/about",
+      "text": "About us",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "about"
+    },
+    {
+      "to": "https://roark.ai/customers",
+      "href": "/customers",
+      "text": "Case studies",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "customers"
+    },
+    {
+      "to": "https://roark.ai/careers",
+      "href": "/careers",
+      "text": "Careers",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "careers"
+    },
+    {
+      "to": "https://roark.ai/blog",
+      "href": "/blog",
+      "text": "Blog",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "blog"
+    },
+    {
+      "to": "https://roark.ai/book-demo",
+      "href": "/book-demo",
+      "text": "Book a demo",
+      "region": "header",
+      "seenOn": "https://roark.ai/",
+      "landsOn": "https://calendly.com/james-roark/book-a-demo-1",
+      "template": null
+    },
+    {
+      "to": "https://roark.ai/brand-kit",
+      "href": "/brand-kit",
+      "text": "Brand kit",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "brand-kit"
+    },
+    {
+      "to": "https://roark.ai/privacy",
+      "href": "/privacy",
+      "text": "Privacy",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "privacy"
+    },
+    {
+      "to": "https://roark.ai/terms",
+      "href": "/terms",
+      "text": "Terms",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "terms"
+    },
+    {
+      "to": "https://roark.ai/dpa",
+      "href": "/dpa",
+      "text": "DPA",
+      "region": "footer",
+      "seenOn": "https://roark.ai/",
+      "template": "dpa"
+    },
+    {
+      "to": "https://roark.ai/",
+      "href": "/",
+      "text": "Roark",
+      "region": "header",
+      "seenOn": "https://roark.ai/dpa",
+      "template": "home"
+    }
+  ],
+  "templates": [
+    {
+      "id": "home",
+      "name": "HomePage",
+      "urlPatterns": [
+        "/"
+      ],
+      "pages": [
+        "https://roark.ai/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Roark - Voice AI Testing & Evals",
+      "sharedHeadings": [
+        "Build, test and run voice agents on one platform.",
+        "One platform, from first prompt to every call.",
+        "Roark Agents",
+        "Roark Evals",
+        "Nearly 4,000",
+        "3.7 to 4.7 out of 5",
+        "Which voice stack is best? We call them all and find out.",
+        "voice stacks ranked",
+        "scored calls",
+        "Tasks completed",
+        "Response time",
+        "Cost per task",
+        "Build and test your voice agent from one file.",
+        "Latest from the blog",
+        "Put your voice agent on Roark."
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "customer",
+          "count": 2,
+          "example": {
+            "from": "https://roark.ai/",
+            "to": "https://roark.ai/customers/seek-pass",
+            "href": "/customers/seek-pass",
+            "text": "Read the SEEK Pass story →"
+          }
+        },
+        {
+          "template": "blog-post",
+          "count": 1,
+          "example": {
+            "from": "https://roark.ai/",
+            "to": "https://roark.ai/blog/voice-ai-benchmarks",
+            "href": "/blog/voice-ai-benchmarks",
+            "text": "Introducing Voice AI Benchmarks Product October 30, 2026"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "tab",
+          "words": [
+            "Booking"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Booking']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Roadside"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Roadside']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Sales"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Sales']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Reservations"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Reservations']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Pause the example calls"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Pause the example calls']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://roark.ai/"
+        }
+      ],
+      "why": {
+        "rule": "start-page",
+        "says": "the start page: always a page type of its own, since every test starts there"
+      }
+    },
+    {
+      "id": "dpa",
+      "name": "DpaPage",
+      "urlPatterns": [
+        "/dpa"
+      ],
+      "pages": [
+        "https://roark.ai/dpa"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Data processing addendum - Roark",
+      "sharedHeadings": [
+        "Data Processing Agreement",
+        "1. Definitions",
+        "2. General Terms",
+        "3. Additional CCPA Requirements",
+        "4. Sub-Processors",
+        "5. Indemnification & Insurance",
+        "6. Conflicts"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "order-form",
+          "count": 1,
+          "example": {
+            "from": "https://roark.ai/dpa",
+            "to": "https://roark.ai/order-form",
+            "href": "/order-form",
+            "text": "Order form"
+          }
+        },
+        {
+          "template": "responsible-ai",
+          "count": 1,
+          "example": {
+            "from": "https://roark.ai/dpa",
+            "to": "https://roark.ai/responsible-ai",
+            "href": "/responsible-ai",
+            "text": "Responsible AI"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /terms, shares 99% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "customers",
+      "name": "CustomersPage",
+      "urlPatterns": [
+        "/customers"
+      ],
+      "pages": [
+        "https://roark.ai/customers"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Customers - Roark",
+      "sharedHeadings": [
+        "How teams observe and simulate agents with Roark.",
+        "Read how teams test their agents with Roark.",
+        "Scaling AI voice agent testing for reference checks across Asia-Pacific",
+        "Nearly 4,000",
+        "3.7 to 4.7 out of 5",
+        "+370",
+        "Multilingual testing for insurance voice agents",
+        "54",
+        "870+",
+        "Over 80%",
+        "Put your own agent to the test."
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "customer",
+          "count": 2,
+          "example": {
+            "from": "https://roark.ai/customers",
+            "to": "https://roark.ai/customers/seek-pass",
+            "href": "/customers/seek-pass",
+            "text": "Read the SEEK Pass story →"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /customers/seek-pass, shares 52% of its layout and 19% of its headings)"
+      }
+    },
+    {
+      "id": "agents",
+      "name": "AgentsPage",
+      "urlPatterns": [
+        "/agents"
+      ],
+      "pages": [
+        "https://roark.ai/agents"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Roark Agents: build and run voice agents",
+      "sharedHeadings": [
+        "Build and run voice agents.",
+        "Booking",
+        "Support",
+        "Sales",
+        "Front desk",
+        "From one sentence to an agent on the phone.",
+        "Describe the job. Get a working agent.",
+        "Start from the stack that scores best.",
+        "Let it do the work, not just talk.",
+        "Answer the phone. Make the call.",
+        "Built for how your business makes money.",
+        "Then prove it works.",
+        "Prefer code? Keep your agent in your repo.",
+        "Build your first voice agent."
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Talk to this agent: Appointment booking"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Talk to this agent: Appointment booking']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://roark.ai/agents"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /build, shares 42% of its layout and 15% of its headings)"
+      }
+    },
+    {
+      "id": "evals",
+      "name": "EvalsPage",
+      "urlPatterns": [
+        "/evals"
+      ],
+      "pages": [
+        "https://roark.ai/evals"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Roark Evals: simulation testing, metrics and monitoring for voice agents",
+      "sharedHeadings": [
+        "Test, monitor and improve your voice agents.",
+        "Nearly 4,000",
+        "3.7 to 4.7 out of 5",
+        "Break it in staging, not in production.",
+        "Every production call, scored.",
+        "Check the scores against people who know.",
+        "From caught issue to proven fix.",
+        "Everything in Roark Evals.",
+        "Scenarios and personas",
+        "Red teaming",
+        "Multilingual testing",
+        "Load testing",
+        "Health checks",
+        "Regression testing",
+        "CI/CD gates",
+        "500+ metrics",
+        "Pronunciation testing",
+        "Custom metrics",
+        "Human review and ground truth",
+        "Issue tracker",
+        "Alerts and monitors",
+        "Tracing and dashboards",
+        "Prompt optimizer",
+        "Ground-truth tuning",
+        "Model, voice and infrastructure fixes",
+        "Fix verification",
+        "Live verification",
+        "Define a simulation in code. Run it from the CLI.",
+        "Which voice stack is best? We call them all and find out.",
+        "voice stacks ranked",
+        "scored calls",
+        "Tasks completed",
+        "Response time",
+        "Cost per task",
+        "See how your agent really does."
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "customer",
+          "count": 2,
+          "example": {
+            "from": "https://roark.ai/evals",
+            "to": "https://roark.ai/customers/seek-pass",
+            "href": "/customers/seek-pass",
+            "text": "Read the SEEK Pass story →"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /, shares 47% of its layout and 19% of its headings)"
+      }
+    },
+    {
+      "id": "industries",
+      "name": "IndustriesPage",
+      "urlPatterns": [
+        "/industries"
+      ],
+      "pages": [
+        "https://roark.ai/industries"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Voice agents by industry - Roark",
+      "sharedHeadings": [
+        "A voice agent built and tested for your calls.",
+        "Put your voice agent on Roark."
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /build, shares 66% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "build",
+      "name": "BuildPage",
+      "urlPatterns": [
+        "/build"
+      ],
+      "pages": [
+        "https://roark.ai/build"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Built by Roark: we build your voice agent for you",
+      "sharedHeadings": [
+        "We build your voice agent for you.",
+        "Booking",
+        "Support",
+        "Sales",
+        "Front desk",
+        "You tell us how your calls should go. We do the rest.",
+        "Map the job",
+        "Connect",
+        "Test and go live",
+        "Built and tested on the same platform AI teams use.",
+        "Built on Roark Agents",
+        "Tested with Roark Evals",
+        "Still yours",
+        "For the calls your business gets.",
+        "Questions",
+        "Which call should we build first?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Talk to an agent: Appointment booking"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Talk to an agent: Appointment booking']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://roark.ai/build"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Which software can it connect to?"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='Which software can it connect to?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/build"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "What happens on an urgent call?"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='What happens on an urgent call?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/build"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Who does it call?"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='Who does it call?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/build"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Where do we start?"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='Where do we start?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/build"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "What does it cost?"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='What does it cost?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/build"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "We already have an agent. Can you still help?"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'We already have an agent. Can you still')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/build"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /industries, shares 66% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "pricing",
+      "name": "PricingPage",
+      "urlPatterns": [
+        "/pricing"
+      ],
+      "pages": [
+        "https://roark.ai/pricing"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Pricing - Roark",
+      "sharedHeadings": [
+        "Start free. Pay for what you use.",
+        "Simulated callsplus provider costs, at cost",
+        "Metricsper metric, on simulated and live calls",
+        "Agents on Roarkfor the voice stack you choose, at cost",
+        "Phone numbersthen $2 a month each",
+        "Transcriptionfree when you send your own",
+        "Three ways to pay. The same platform on every plan.",
+        "Estimate your monthly bill.",
+        "Simulated call minutes a month",
+        "Live call minutes scored a month",
+        "Metrics on each call",
+        "We send our own transcripts for live calls",
+        "Compare plans.",
+        "Plan",
+        "Pay as you go",
+        "Team",
+        "Enterprise",
+        "Best for",
+        "Starting price",
+        "Included usage",
+        "Simulation rate (drawn from usage)",
+        "Metric evaluation (live & simulated calls)",
+        "Post-call transcription (only when you don’t send your own)",
+        "Agent minutes (agents on Roark, including test calls)",
+        "Phone numbers for your agents",
+        "Simulation over real PSTN & WebRTC, 45 languages",
+        "500+ metrics, plus unlimited custom metrics",
+        "Persona & scenario libraries, voice models",
+        "Production monitoring & call replay",
+        "Dashboards, saved reports & OTEL traces",
+        "Every integration (Vapi, Retell, LiveKit, Pipecat…) + SDKs",
+        "REST API, MCP server, CLI & skills",
+        "SOC 2 Type II, HIPAA BAA & penetration testing",
+        "Projects",
+        "Seats",
+        "Concurrent lines included",
+        "Add more concurrency",
+        "Trace retention",
+        "SSO / SAML with SCIM provisioning",
+        "Custom roles & permissions (RBAC)",
+        "IP whitelisting",
+        "Data residency & extended retention",
+        "Custom security reviews",
+        "Signed DPA (data processing agreement)",
+        "Uptime SLA",
+        "Support",
+        "Onboarding",
+        "Success sessions",
+        "How you pay",
+        "Payment methods",
+        "Pricing questions.",
+        "Is there really a free tier?",
+        "How are agents on Roark billed?",
+        "How does billing work?",
+        "What’s the Team plan for?",
+        "What does “provider costs passed through” mean?",
+        "How are my live production calls billed?",
+        "What are post-call transcription costs?",
+        "What is a concurrent line?",
+        "Can we pay by invoice or purchase order?",
+        "Do you charge per seat or per metric enabled?",
+        "Is SOC 2 or HIPAA locked to a higher tier?",
+        "Start with $50 of credit."
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "tab",
+          "words": [
+            "Roark Evals"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Roark Evals']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/pricing"
+        },
+        {
+          "kind": "tab",
+          "words": [
+            "Roark Agents"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Roark Agents']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/pricing"
+        },
+        {
+          "kind": "range field",
+          "words": [
+            "Simulated call minutes a month"
+          ],
+          "region": "main",
+          "value": "2000",
+          "xpath": "//input[@id=//label[normalize-space()='Simulated call minutes a month']/@for]",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://roark.ai/pricing"
+        },
+        {
+          "kind": "range field",
+          "words": [
+            "Live call minutes scored a month"
+          ],
+          "region": "main",
+          "value": "10000",
+          "xpath": "//input[@id=//label[normalize-space()='Live call minutes scored a month']/@for]",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://roark.ai/pricing"
+        },
+        {
+          "kind": "range field",
+          "words": [
+            "Metrics on each call"
+          ],
+          "region": "main",
+          "value": "5",
+          "xpath": "//input[@id=//label[normalize-space()='Metrics on each call']/@for]",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://roark.ai/pricing"
+        },
+        {
+          "kind": "checkbox",
+          "words": [
+            "We send our own transcripts for live calls"
+          ],
+          "region": "main",
+          "xpath": "//section[@id='estimate']//div[div/div/label[normalize-space()='Simulated call minutes a month']]/label/input",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/pricing"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /customers, shares 49% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "security",
+      "name": "SecurityPage",
+      "urlPatterns": [
+        "/security"
+      ],
+      "pages": [
+        "https://roark.ai/security"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Security & compliance - Roark",
+      "sharedHeadings": [
+        "Your calls are the most sensitive data you hold. We treat them that way.",
+        "Where our programme stands.",
+        "SOC 2 Type II",
+        "HIPAA",
+        "Penetration testing",
+        "ISO 27001",
+        "The evidence lives in our trust center.",
+        "Operating controls.",
+        "SSO / SAML",
+        "Role-based access",
+        "Data residency & retention",
+        "Put Roark through your security review."
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /careers, shares 67% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "partners",
+      "name": "PartnersPage",
+      "urlPatterns": [
+        "/partners"
+      ],
+      "pages": [
+        "https://roark.ai/partners"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Partner program - Roark",
+      "sharedHeadings": [
+        "Test the voice agents you build. Get paid for it.",
+        "You are already in the room for the tooling decision.",
+        "Who it is for",
+        "Two ways to earn.",
+        "Standard rate",
+        "Volume (5+ active accounts)",
+        "Payout",
+        "Starter / SMB",
+        "Growth / Team",
+        "Enterprise",
+        "How it works.",
+        "You introduce us",
+        "We take it from there",
+        "You get paid",
+        "Why partner with Roark",
+        "What your clients get",
+        "Download the program pack.",
+        "Partner questions.",
+        "Does it cost anything to join?",
+        "Can I pick a different model per client?",
+        "How do you avoid channel conflict?",
+        "When and how do I get paid?",
+        "Do I have to manage the customer myself?",
+        "Try Roark on your next build."
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /careers, shares 55% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "about",
+      "name": "AboutPage",
+      "urlPatterns": [
+        "/about"
+      ],
+      "pages": [
+        "https://roark.ai/about"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "About us - Roark",
+      "sharedHeadings": [
+        "We learned the hard way how hard testing is. So we built Roark.",
+        "Two different industries, one identical scar.",
+        "Transcripts lie. Demos pass. Production decides.",
+        "So we built the tool we couldn’t buy.",
+        "Built by the people who got burned.",
+        "James Zammit",
+        "Daniel Gauci Mizzi",
+        "The team.",
+        "Backed by.",
+        "Fully remote, across three home bases.",
+        "Hear what your callers hear."
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /careers, shares 58% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "careers",
+      "name": "CareersPage",
+      "urlPatterns": [
+        "/careers"
+      ],
+      "pages": [
+        "https://roark.ai/careers"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Careers - Roark",
+      "sharedHeadings": [
+        "Help voice AI keep its promises.",
+        "How we work.",
+        "Small team, whole problems",
+        "Ship weekly, learn daily",
+        "Remote with real overlap",
+        "Taste matters",
+        "Three seats at the founding table.",
+        "Founding Account Executive",
+        "Founding Software Engineer, Product",
+        "Founding Software Engineer, AI & Voice Systems",
+        "Don't fit any of these boxes?",
+        "See what you'd be building."
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "career",
+          "count": 3,
+          "example": {
+            "from": "https://roark.ai/careers",
+            "to": "https://roark.ai/careers/founding-account-executive",
+            "href": "/careers/founding-account-executive",
+            "text": "Founding Account Executive Go-to-market · Remote · San Francisco Our first go-t…"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /customers, shares 69% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "blog",
+      "name": "BlogPage",
+      "urlPatterns": [
+        "/blog"
+      ],
+      "pages": [
+        "https://roark.ai/blog"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Blog: voice AI insights & updates - Roark",
+      "sharedHeadings": [
+        "Field notes on testing voice AI.",
+        "Testing model-owned endpointing in voice AI agents",
+        "Also new",
+        "Every post, by topic.",
+        "Voice AI Testing",
+        "Evaluation Strategy",
+        "Platform Comparison",
+        "Compliance & QA",
+        "Product",
+        "Test before your callers do."
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "blog-post",
+          "count": 27,
+          "example": {
+            "from": "https://roark.ai/blog",
+            "to": "https://roark.ai/blog/testing-voice-ai-collections-agents",
+            "href": "/blog/testing-voice-ai-collections-agents",
+            "text": "Testing voice AI collections agents before they dial a single consumer Evaluati…"
+          }
+        },
+        {
+          "template": "blog-how-to-test",
+          "count": 1,
+          "example": {
+            "from": "https://roark.ai/blog",
+            "to": "https://roark.ai/blog/how-to-test-retell-ai-voice-agents",
+            "href": "/blog/how-to-test-retell-ai-voice-agents",
+            "text": "How to test Retell AI voice agents 11 min read July 5, 2026"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /industries, shares 62% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "brand-kit",
+      "name": "BrandKitPage",
+      "urlPatterns": [
+        "/brand-kit"
+      ],
+      "pages": [
+        "https://roark.ai/brand-kit"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Brand kit - Roark",
+      "sharedHeadings": [
+        "The Roark brand kit.",
+        "Logo",
+        "Wordmark",
+        "Logomark",
+        "A few asks",
+        "Our names.",
+        "Roark",
+        "Roark Agents",
+        "Roark Evals",
+        "Built by Roark",
+        "Color",
+        "Greens",
+        "Neutrals",
+        "In the product",
+        "Type",
+        "Put your voice agent on Roark."
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /industries, shares 58% of its layout and 6% of its headings)"
+      }
+    },
+    {
+      "id": "privacy",
+      "name": "PrivacyPage",
+      "urlPatterns": [
+        "/privacy"
+      ],
+      "pages": [
+        "https://roark.ai/privacy"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Privacy policy - Roark",
+      "sharedHeadings": [
+        "Privacy Policy",
+        "Interpretation and Definitions",
+        "Interpretation",
+        "Definitions",
+        "Collecting and Using Your Personal Data",
+        "Types of Data Collected",
+        "Personal Data",
+        "Usage Data",
+        "Tracking Technologies and Cookies",
+        "Use of Your Personal Data",
+        "Retention of Your Personal Data",
+        "Transfer of Your Personal Data",
+        "Delete Your Personal Data",
+        "Disclosure of Your Personal Data",
+        "Business Transactions",
+        "Law Enforcement",
+        "Other Legal Requirements",
+        "Security of Your Personal Data",
+        "Detailed Information on the Processing of Your Personal Data",
+        "Analytics",
+        "Email Marketing",
+        "Payments",
+        "GDPR Privacy",
+        "Legal Basis for Processing Personal Data under GDPR",
+        "Your Rights under the GDPR",
+        "CCPA/CPRA Privacy Notice",
+        "Categories of Personal Information Collected",
+        "Sources of Personal Information",
+        "Your Rights under the CCPA/CPRA",
+        "Do Not Sell My Personal Information",
+        "Children's Privacy",
+        "Links to Other Websites",
+        "Changes to this Privacy Policy"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "order-form",
+          "count": 1,
+          "example": {
+            "from": "https://roark.ai/privacy",
+            "to": "https://roark.ai/order-form",
+            "href": "/order-form",
+            "text": "Order form"
+          }
+        },
+        {
+          "template": "responsible-ai",
+          "count": 1,
+          "example": {
+            "from": "https://roark.ai/privacy",
+            "to": "https://roark.ai/responsible-ai",
+            "href": "/responsible-ai",
+            "text": "Responsible AI"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /order-form, shares 92% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "terms",
+      "name": "TermsPage",
+      "urlPatterns": [
+        "/terms"
+      ],
+      "pages": [
+        "https://roark.ai/terms"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Terms of service - Roark",
+      "sharedHeadings": [
+        "Cloud Service Agreement — Framework Terms",
+        "1. Service",
+        "2. Restrictions & Obligations",
+        "3. Privacy & Security",
+        "4. Payment & Taxes",
+        "5. Term & Termination",
+        "6. Representations & Warranties",
+        "7. Disclaimer of Warranties",
+        "8. Limitation of Liability",
+        "9. Indemnification",
+        "10. Confidentiality",
+        "11. Reservation of Rights",
+        "12. General Terms",
+        "13. Definitions",
+        "Attribution"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "order-form",
+          "count": 1,
+          "example": {
+            "from": "https://roark.ai/terms",
+            "to": "https://roark.ai/order-form",
+            "href": "/order-form",
+            "text": "Order form"
+          }
+        },
+        {
+          "template": "responsible-ai",
+          "count": 1,
+          "example": {
+            "from": "https://roark.ai/terms",
+            "to": "https://roark.ai/responsible-ai",
+            "href": "/responsible-ai",
+            "text": "Responsible AI"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /dpa, shares 99% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "product-simulation",
+      "name": "ProductSimulationPage",
+      "urlPatterns": [
+        "/product/simulation"
+      ],
+      "pages": [
+        "https://roark.ai/product/simulation"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Simulation testing for voice AI agents - Roark",
+      "sharedHeadings": [
+        "Find what breaks before your callers do.",
+        "Break it in staging, not in production.",
+        "Every caller you’ll get, and the ones trying to break it.",
+        "The way the world actually calls.",
+        "Fix one caller without breaking another.",
+        "Survives launch day, and every day after.",
+        "First word, 95th percentile",
+        "Turn latency, 95th percentile",
+        "Dropped or errored calls",
+        "Define a simulation in code. Run it from the CLI.",
+        "Which voice stack is best? We call them all and find out.",
+        "voice stacks ranked",
+        "scored calls",
+        "Tasks completed",
+        "Response time",
+        "Cost per task",
+        "Run your first suite today."
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /, shares 42% of its layout and 23% of its headings)"
+      }
+    },
+    {
+      "id": "product-post-call-analysis",
+      "name": "ProductPostCallAnalysisPage",
+      "urlPatterns": [
+        "/product/post-call-analysis"
+      ],
+      "pages": [
+        "https://roark.ai/product/post-call-analysis"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Post-call analysis for voice AI agents - Roark",
+      "sharedHeadings": [
+        "Every production call, scored and explained.",
+        "The score is the start.",
+        "Scored on what your customer actually heard.",
+        "500+",
+        "Custom",
+        "Audio and text",
+        "Every failure filed, with the call attached.",
+        "Your team hears first, and sees whether the fix worked.",
+        "See which part of the stack was slow.",
+        "Your first call scored in under a minute.",
+        "See how your calls really go."
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /product/human-review, shares 56% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "product-human-review",
+      "name": "ProductHumanReviewPage",
+      "urlPatterns": [
+        "/product/human-review"
+      ],
+      "pages": [
+        "https://roark.ai/product/human-review"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Human review & ground truth for voice AI metrics - Roark",
+      "sharedHeadings": [
+        "Ground truth for every metric.",
+        "Metrics your experts can vouch for.",
+        "Your team sets the ground truth.",
+        "Multiple reviewers",
+        "Settled in place",
+        "A rubric for each metric",
+        "Labels on the moment",
+        "See which metrics you can trust.",
+        "Tune the metric until it agrees with you.",
+        "Make your metrics agree with your team."
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /product/self-improvement, shares 61% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "product-self-improvement",
+      "name": "ProductSelfImprovementPage",
+      "urlPatterns": [
+        "/product/self-improvement"
+      ],
+      "pages": [
+        "https://roark.ai/product/self-improvement"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Self-improving voice AI agents - Roark",
+      "sharedHeadings": [
+        "Self-improving agents, with you in the loop.",
+        "From caught issue to proven fix.",
+        "Post-call analysis catches it.",
+        "Simulation finds the fix that works.",
+        "Roark drafts the fix. Your team decides.",
+        "Prompt edits",
+        "Model and voice fixes",
+        "Tool and infra fixes",
+        "You ship. Roark confirms it worked.",
+        "Issue comes back",
+        "Score on the metric that caught it",
+        "Regressions on other metrics",
+        "Next: a tighter loop, with you in control.",
+        "Roark catches the issue, drafts the fix and proves it",
+        "Fixes sourced continuously, ranked by simulated wins",
+        "You approve the fix in one step, Roark verifies it live",
+        "Turn your next failed call into a fix."
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /product/human-review, shares 61% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "industry",
+      "name": "IndustryPage",
+      "urlPatterns": [
+        "/industries/*"
+      ],
+      "pages": [
+        "https://roark.ai/industries/healthcare",
+        "https://roark.ai/industries/finance",
+        "https://roark.ai/industries/insurance",
+        "https://roark.ai/industries/home-services",
+        "https://roark.ai/industries/real-estate",
+        "https://roark.ai/industries/hospitality",
+        "https://roark.ai/industries/retail",
+        "https://roark.ai/industries/customer-support"
+      ],
+      "repeated": true,
+      "knownUrls": 8,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Hourly cost of that time",
+        "Staff time you could get back each month",
+        "Build it with Roark Agents.",
+        "Test it with Roark Evals.",
+        "When a call goes wrong, you hear about it first.",
+        "Why run it on Roark.",
+        "Pay for what performs",
+        "One place to build and test",
+        "You stay in control",
+        "Two ways to get it.",
+        "Build it yourself.",
+        "Have our team build it."
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Talk to an agent: New patient booking"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Talk to an agent: New patient booking']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/healthcare"
+        },
+        {
+          "kind": "range field",
+          "words": [
+            "Calls you miss each week"
+          ],
+          "region": "main",
+          "value": "40",
+          "xpath": "//input[@id='_R_27inpfiv4nmlb_-missedPerWeek']",
+          "stability": "Strong",
+          "pages": 8,
+          "seenOn": "https://roark.ai/industries/healthcare",
+          "changes": true
+        },
+        {
+          "kind": "range field",
+          "words": [
+            "Share that would book a visit"
+          ],
+          "region": "main",
+          "value": "40",
+          "xpath": "//input[@id='_R_27inpfiv4nmlb_-winRatePercent']",
+          "stability": "Strong",
+          "pages": 8,
+          "seenOn": "https://roark.ai/industries/healthcare",
+          "changes": true
+        },
+        {
+          "kind": "range field",
+          "words": [
+            "Average visit value"
+          ],
+          "region": "main",
+          "value": "180",
+          "xpath": "//input[@id='_R_27inpfiv4nmlb_-averageValue']",
+          "stability": "Strong",
+          "pages": 8,
+          "seenOn": "https://roark.ai/industries/healthcare",
+          "changes": true
+        },
+        {
+          "kind": "range field",
+          "words": [
+            "Front desk hours on the phone each week"
+          ],
+          "region": "main",
+          "value": "60",
+          "xpath": "//input[@id='_R_27inpfiv4nmlb_-staffHoursPerWeek']",
+          "stability": "Strong",
+          "pages": 8,
+          "seenOn": "https://roark.ai/industries/healthcare",
+          "changes": true
+        },
+        {
+          "kind": "range field",
+          "words": [
+            "Hourly cost of that time"
+          ],
+          "region": "main",
+          "value": "24",
+          "xpath": "//input[@id='_R_27inpfiv4nmlb_-hourlyCost']",
+          "stability": "Strong",
+          "pages": 8,
+          "seenOn": "https://roark.ai/industries/healthcare",
+          "changes": true
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The Monday morning rush No patient waits on hold or gives..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The Monday morning rushNo patient waits')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/healthcare"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The refill request Refills stop piling up in your voicemail."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The refill requestRefills stop piling up')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/healthcare"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The worried caller Urgent calls reach a person, fast."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The worried callerUrgent calls reach a')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/healthcare"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Tomorrow's visits Fewer empty slots from no-shows."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),\"Tomorrow's visitsFewer empty slots from\")]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/healthcare"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Overdue checkups Patients come back on time, and so does..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Overdue checkupsPatients come back on')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/healthcare"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The missed appointment No-shows get a second chance, not..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The missed appointmentNo-shows get a')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/healthcare"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Talk to an agent: Payment question"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Talk to an agent: Payment question']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/finance"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The late night lost card Cards get locked in minutes, not..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The late night lost cardCards get locked')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/finance"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The payment arrangement Customers who are struggling stil..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The payment arrangementCustomers who are')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/finance"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The scam in progress Fraud reaches a person before money..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The scam in progressFraud reaches a')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/finance"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The upcoming payment Fewer late payments and fewer late f..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The upcoming paymentFewer late payments')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/finance"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The fraud alert Real charges go through and fake ones get..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The fraud alertReal charges go through')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/finance"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The unfinished application More applications turn into fu..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The unfinished applicationMore')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/finance"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Talk to an agent: First notice of loss"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Talk to an agent: First notice of loss']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/insurance"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The roadside claim Claims start the moment the accident h..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The roadside claimClaims start the')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/insurance"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The coverage question Answers come from the policy, not a..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The coverage questionAnswers come from')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/insurance"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The quote shopper They get a quote from you before they c..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The quote shopperThey get a quote from')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/insurance"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Upcoming renewals Fewer policies lapse without a conversa..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Upcoming renewalsFewer policies lapse')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/insurance"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Claim updates Claimants stop calling to ask where things..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Claim updatesClaimants stop calling to')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/insurance"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Open quotes More of your quotes turn into policies."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Open quotesMore of your quotes turn into')]",
+          "stability": "OK",
+          "pages": 2,
+          "seenOn": "https://roark.ai/industries/insurance"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Talk to an agent: Emergency call"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Talk to an agent: Emergency call']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/home-services"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The 2 AM emergency You keep the job the next company woul..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The 2 AM emergencyYou keep the job the')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/home-services"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The heat wave rush Your busiest days stop costing you cus..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The heat wave rushYour busiest days stop')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/home-services"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The price shopper They book with you before they call any..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The price shopperThey book with you')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/home-services"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Seasonal tune-ups Quiet weeks get filled with paid work."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Seasonal tune-upsQuiet weeks get filled')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/home-services"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Tomorrow's appointments Fewer trucks roll to empty houses."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),\"Tomorrow's appointmentsFewer trucks roll\")]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/home-services"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Talk to an agent: Listing call"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Talk to an agent: Listing call']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/real-estate"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The 9 PM listing call The buyer sees the house with you f..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The 9 PM listing callThe buyer sees the')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/real-estate"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The open house weekend You stop trading one deal for anot..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The open house weekendYou stop trading')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/real-estate"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The seller inquiry You get the listing conversation first."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The seller inquiryYou get the listing')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/real-estate"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The new web lead The leads you pay for get answered."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The new web leadThe leads you pay for')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/real-estate"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The cold database Leads you already paid for become new d..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The cold databaseLeads you already paid')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/real-estate"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "After the showing Interested buyers stay with you."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'After the showingInterested buyers stay')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/real-estate"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Talk to an agent: Room booking"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Talk to an agent: Room booking']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/hospitality"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The Friday night rush No booking call goes unanswered whi..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The Friday night rushNo booking call')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/hospitality"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The late arrival Rooms aren’t released while the guest is..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The late arrivalRooms aren’t released')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/hospitality"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The caller in another language Every guest books in the l..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The caller in another languageEvery')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/hospitality"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Tomorrow's bookings Fewer empty tables from no-shows."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),\"Tomorrow's bookingsFewer empty tables\")]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/hospitality"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The waitlist A cancellation becomes a full table, not a l..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The waitlistA cancellation becomes a')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/hospitality"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "After the stay Problems reach your team, and good stays b..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'After the stayProblems reach your team,')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/hospitality"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Talk to an agent: Order status"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Talk to an agent: Order status']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/retail"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The holiday rush No shopper waits on hold or gives up."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The holiday rushNo shopper waits on hold')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/retail"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The late return Your policy holds, and the customer still..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The late returnYour policy holds, and')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/retail"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The stock question Shoppers buy with confidence, not a gu..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The stock questionShoppers buy with')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/retail"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The late delivery Fewer angry calls and fewer chargebacks."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The late deliveryFewer angry calls and')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/retail"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Back in stock Waitlisted shoppers buy before it sells out..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'Back in stockWaitlisted shoppers buy')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/retail"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The unclaimed pickup Orders waiting in store get collecte..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The unclaimed pickupOrders waiting in')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/retail"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Talk to an agent: Billing question"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Talk to an agent: Billing question']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/customer-support"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The Monday billing spike Routine questions stop clogging..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The Monday billing spikeRoutine')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/customer-support"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The locked account Customers get back in without waiting..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The locked accountCustomers get back in')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/customer-support"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The caller who wants a person Escalations land with conte..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The caller who wants a personEscalations')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/customer-support"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The fixed ticket Tickets close with the customer’s word,..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The fixed ticketTickets close with the')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/customer-support"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The planned outage Customers hear it from you first, not..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The planned outageCustomers hear it from')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/customer-support"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "The renewal check-in At-risk customers get a call before..."
+          ],
+          "region": "main",
+          "xpath": "//button[starts-with(normalize-space(),'The renewal check-inAt-risk customers')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://roark.ai/industries/customer-support"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 8 pages read look alike (layout 99% the same, headings 23%) and share the address pattern /industries/*; joined by: the layouts agree, with some headings shared (28 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 28
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-post",
+      "name": "BlogPostPage",
+      "urlPatterns": [
+        "/blog/*"
+      ],
+      "pages": [
+        "https://roark.ai/blog/roark-v2",
+        "https://roark.ai/blog/testing-voice-agents-mcp-servers",
+        "https://roark.ai/blog/testing-preemptive-generation-voice-agents",
+        "https://roark.ai/blog/your-voice-agent-vendor-cannot-be-your-qa",
+        "https://roark.ai/blog/testing-outbound-ivr-navigation-voice-agents",
+        "https://roark.ai/blog/two-minute-voice-agent-qa-gap",
+        "https://roark.ai/blog/testing-voice-agents-that-quote-prices",
+        "https://roark.ai/blog/vendor-simulations-arent-your-acceptance-test",
+        "https://roark.ai/blog/testing-voice-ai-collections-agents",
+        "https://roark.ai/blog/red-teaming-voice-agents-prompt-injection",
+        "https://roark.ai/blog/testing-async-tool-calls-in-voice-agents",
+        "https://roark.ai/blog/containment-rate-is-not-resolution-voice-ai",
+        "https://roark.ai/blog/testing-voice-agents-unstable-asr-partials",
+        "https://roark.ai/blog/testing-voice-agents-fnol-insurance-claims-intake",
+        "https://roark.ai/blog/roark-vs-bluejay",
+        "https://roark.ai/blog/voice-ai-benchmarks",
+        "https://roark.ai/blog/testing-voice-agents-code-switching",
+        "https://roark.ai/blog/testing-full-duplex-voice-agents",
+        "https://roark.ai/blog/leaderboard-is-not-your-voice-agent-benchmark",
+        "https://roark.ai/blog/testing-voice-agents-audio-decision-layer",
+        "https://roark.ai/blog/testing-voice-agent-medication-name-pronunciation",
+        "https://roark.ai/blog/testing-alphanumeric-capture-voice-agents",
+        "https://roark.ai/blog/roark-vs-hamming",
+        "https://roark.ai/blog/testing-llm-authored-audio-tags-voice-ai-agents",
+        "https://roark.ai/blog/testing-voice-agents-background-noise",
+        "https://roark.ai/blog/testing-hangup-voice-ai-agents",
+        "https://roark.ai/blog/containment-rate-isnt-a-launch-metric"
+      ],
+      "repeated": true,
+      "knownUrls": 96,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Keep reading."
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "blog-post",
+          "count": 9,
+          "example": {
+            "from": "https://roark.ai/blog/roark-v2",
+            "to": "https://roark.ai/blog/voice-ai-benchmarks",
+            "href": "/blog/voice-ai-benchmarks",
+            "text": "Introducing Voice AI Benchmarks Product October 30, 2026"
+          }
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 27 pages read look alike (layout 92% the same, headings 7%) and share the address pattern /blog/*; joined by: a listing: nearly the same layout, in one folder pattern (340 comparisons); the layouts agree, with some headings shared (9 comparisons); 2 comparisons held by no rule",
+        "joinedBy": [
+          {
+            "rule": "listing-folder",
+            "pairs": 340
+          },
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 9
+          }
+        ],
+        "apart": 2
+      }
+    },
+    {
+      "id": "career",
+      "name": "CareerPage",
+      "urlPatterns": [
+        "/careers/*"
+      ],
+      "pages": [
+        "https://roark.ai/careers/ai-voice-engineer",
+        "https://roark.ai/careers/product-engineer",
+        "https://roark.ai/careers/founding-account-executive"
+      ],
+      "repeated": true,
+      "knownUrls": 3,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "What you'll do",
+        "What you'll bring",
+        "Nice to have",
+        "Team",
+        "Location",
+        "See what you'd be building."
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 3 pages read look alike (layout 100% the same, headings 66%) and share the address pattern /careers/*; joined by: the headings agree, with some layout shared (3 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "headings-agree",
+            "pairs": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "customer",
+      "name": "CustomerPage",
+      "urlPatterns": [
+        "/customers/*"
+      ],
+      "pages": [
+        "https://roark.ai/customers/strala",
+        "https://roark.ai/customers/seek-pass"
+      ],
+      "repeated": true,
+      "knownUrls": 2,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Company",
+        "Industry",
+        "Use case",
+        "Languages tested",
+        "Roark products",
+        "Challenge",
+        "Approach",
+        "Results",
+        "More case studies."
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "customer",
+          "count": 2,
+          "example": {
+            "from": "https://roark.ai/customers/strala",
+            "to": "https://roark.ai/customers/seek-pass",
+            "href": "/customers/seek-pass",
+            "text": "SEEK Pass uses Roark to simulate and evaluate AI-powered Reference Check conver…"
+          }
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 2 pages read look alike (layout 94% the same, headings 45%) and share the address pattern /customers/*; joined by: the layouts agree, with some headings shared (1 comparison)",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "order-form",
+      "name": "OrderFormPage",
+      "urlPatterns": [
+        "/order-form"
+      ],
+      "pages": [
+        "https://roark.ai/order-form"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Order form - Roark",
+      "sharedHeadings": [
+        "Self-Serve Order Form",
+        "Framework Terms",
+        "Cloud Service",
+        "Order Date",
+        "Subscription Period",
+        "Subscription Fees",
+        "Payment Process",
+        "Auto-Renewal",
+        "Effective Date",
+        "Governing Law",
+        "Chosen Courts",
+        "Covered Claims",
+        "General Cap Amount",
+        "Increased Cap Amount",
+        "Increased Claims",
+        "Uninsured Claims",
+        "Notice Address — Provider",
+        "Notice Address — Customer",
+        "Technical Support",
+        "Use Limitations",
+        "Beta Products",
+        "Need a Counter-Signed Order Form?"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "responsible-ai",
+          "count": 1,
+          "example": {
+            "from": "https://roark.ai/order-form",
+            "to": "https://roark.ai/responsible-ai",
+            "href": "/responsible-ai",
+            "text": "Responsible AI"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /terms, shares 94% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "responsible-ai",
+      "name": "ResponsibleAiPage",
+      "urlPatterns": [
+        "/responsible-ai"
+      ],
+      "pages": [
+        "https://roark.ai/responsible-ai"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Responsible AI - Roark",
+      "sharedHeadings": [
+        "Responsible AI at Roark",
+        "Transparency",
+        "Human oversight",
+        "Privacy and data protection",
+        "Fairness in measurement",
+        "Accountability",
+        "Reliability and bounded behaviour",
+        "Certification"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "order-form",
+          "count": 1,
+          "example": {
+            "from": "https://roark.ai/responsible-ai",
+            "to": "https://roark.ai/order-form",
+            "href": "/order-form",
+            "text": "Order form"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /terms, shares 97% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "blog-how-to-test",
+      "name": "BlogHowToTestPage",
+      "urlPatterns": [
+        "/blog/how-to-test-retell-ai-voice-agents"
+      ],
+      "pages": [
+        "https://roark.ai/blog/how-to-test-retell-ai-voice-agents"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "How to Test Retell AI Voice Agents: A Practitioner's Guide - Roark",
+      "sharedHeadings": [
+        "How to test Retell AI voice agents",
+        "Where Retell agents actually fail",
+        "What Retell gives you natively — and where it stops",
+        "Testing surface",
+        "Automatable in batch?",
+        "Exercises real audio?",
+        "A simulation-first methodology",
+        "Testing Retell agents with Roark",
+        "Connecting takes five steps",
+        "Connection name",
+        "API key",
+        "Phone simulations against your actual agent",
+        "What to measure",
+        "Retell failure class",
+        "What Roark doesn't do",
+        "FAQ",
+        "Can I use Retell's batch-test API with a custom-LLM agent?",
+        "Do I need a phone number to test a Retell agent?",
+        "How do new Retell calls get into Roark after I connect?",
+        "How do I catch regressions I didn't cause?",
+        "What latency should a Retell agent target?",
+        "Is Roark suitable for HIPAA-regulated Retell deployments?",
+        "Keep reading.",
+        "See how your agent handles real calls."
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /blog/testing-voice-ai-collections-agents, shares 81% of its layout and 9% of its headings)"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://roark.ai/book-demo",
+      "reason": "redirects off the site"
+    }
+  ],
+  "userAgent": "Mozilla/5.0 (compatible; SuiteBuilder/1.0; +https://github.com/Ghost-in-the-Kernel-Labs/Ghost-in-the-Kernel-Labs-suite-builder-docs)",
+  "findings": [
+    {
+      "code": "SITE-24",
+      "severity": "minor",
+      "unconfirmed": true,
+      "listed": [
+        "missing header",
+        "missing headers"
+      ],
+      "title": "4 security headers no page sends: unconfirmed (what every free site checker reports)",
+      "where": [
+        {
+          "url": "https://roark.ai/",
+          "says": "no page of the site sends Strict-Transport-Security (without it, browsers are not told to keep to https)",
+          "ofSite": true
+        },
+        {
+          "url": "https://roark.ai/",
+          "says": "no page of the site sends Content-Security-Policy (without it, nothing limits which scripts a page may run)",
+          "ofSite": true
+        },
+        {
+          "url": "https://roark.ai/",
+          "says": "no page of the site sends X-Frame-Options or frame-ancestors (without it, another site can frame the page to trick a click)",
+          "ofSite": true
+        },
+        {
+          "url": "https://roark.ai/",
+          "says": "no page of the site sends X-Content-Type-Options: nosniff (without it, a browser may guess a file's type from its content)",
+          "ofSite": true
+        }
+      ],
+      "why": "Each header closes off one way the site could be misused (a downgrade to http, a script slipped in, the site framed in another to trick a click, a file's type guessed from its content). A missing one is a weaker defence, not a sign the site has been attacked; security reviews ask for them, and each costs a line of server configuration.",
+      "fix": "Add the missing headers in the web server or the CDN (one setting each), starting with Strict-Transport-Security."
+    },
+    {
+      "code": "SITE-29",
+      "severity": "minor",
+      "unconfirmed": true,
+      "listed": [
+        "address",
+        "addresses"
+      ],
+      "title": "The site publishes no security.txt, the file that tells security researchers whom to contact: unconfirmed (what every free site checker reports)",
+      "where": [
+        {
+          "url": "https://roark.ai/.well-known/security.txt",
+          "says": "answered 404"
+        }
+      ],
+      "why": "Researchers who find a security problem look for /.well-known/security.txt to know whom to tell (RFC 9116); without it they may not report it, or report it publicly.",
+      "fix": "Publish /.well-known/security.txt with a Contact line (an email address or a form) and an Expires line."
+    },
+    {
+      "code": "SITE-40",
+      "severity": "info",
+      "unconfirmed": true,
+      "title": "63 scripts and style sheets from other sites' hosts did not load on 63 pages, as seen by an automated visitor: unconfirmed (other sites may block automated visitors); check in a browser",
+      "where": [
+        {
+          "url": "https://roark.ai/",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/dpa",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/customers",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/agents",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/evals",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/industries",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/build",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/pricing",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/security",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/partners",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/about",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/careers",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/brand-kit",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/privacy",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/terms",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/product/simulation",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/product/post-call-analysis",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/product/human-review",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/product/self-improvement",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/industries/healthcare",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/industries/finance",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/industries/insurance",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/industries/home-services",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/industries/real-estate",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/industries/hospitality",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/industries/retail",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/industries/customer-support",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/roark-v2",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/testing-voice-agents-mcp-servers",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/testing-preemptive-generation-voice-agents",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/careers/ai-voice-engineer",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/customers/strala",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/careers/product-engineer",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/order-form",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/responsible-ai",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/careers/founding-account-executive",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/customers/seek-pass",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/your-voice-agent-vendor-cannot-be-your-qa",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/testing-outbound-ivr-navigation-voice-agents",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/two-minute-voice-agent-qa-gap",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/testing-voice-agents-that-quote-prices",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/vendor-simulations-arent-your-acceptance-test",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/testing-voice-ai-collections-agents",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/red-teaming-voice-agents-prompt-injection",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/testing-async-tool-calls-in-voice-agents",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/containment-rate-is-not-resolution-voice-ai",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/testing-voice-agents-unstable-asr-partials",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/how-to-test-retell-ai-voice-agents",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/testing-voice-agents-fnol-insurance-claims-intake",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/roark-vs-bluejay",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/voice-ai-benchmarks",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/testing-voice-agents-code-switching",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/testing-full-duplex-voice-agents",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/leaderboard-is-not-your-voice-agent-benchmark",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/testing-voice-agents-audio-decision-layer",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/testing-voice-agent-medication-name-pronunciation",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/testing-alphanumeric-capture-voice-agents",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/roark-vs-hamming",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/testing-llm-authored-audio-tags-voice-ai-agents",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/testing-voice-agents-background-noise",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/testing-hangup-voice-ai-agents",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://roark.ai/blog/containment-rate-isnt-a-launch-metric",
+          "says": "1 request: b2bjsstore.s3.us-west-2.amazonaws.com/b/LNKLDHP2ZPOJ/LNKLDHP2ZPOJ.js.… (ERR_BLOCKED_BY_ORB)"
+        }
+      ],
+      "why": "Another site's script or style sheet (a video player, a widget, an analytics tag) failed while the crawler read the page. Many such services refuse or slow an automated visitor while they serve a person, so this is not said as a fact about the site; when it also fails in a browser, the part of the page that uses it does not work.",
+      "fix": "Open the page in an ordinary browser with the developer tools' network tab and console. If the request fails there too, check the embed's address and the account with that service, or remove the embed."
+    }
+  ],
+  "siteControls": [
+    {
+      "kind": "button",
+      "words": [
+        "Products"
+      ],
+      "region": "header",
+      "xpath": "//button[normalize-space()='Products']",
+      "stability": "OK",
+      "pages": 63,
+      "seenOn": "https://roark.ai/"
+    },
+    {
+      "kind": "button",
+      "words": [
+        "Industries"
+      ],
+      "region": "header",
+      "xpath": "//button[normalize-space()='Industries']",
+      "stability": "OK",
+      "pages": 63,
+      "seenOn": "https://roark.ai/"
+    },
+    {
+      "kind": "button",
+      "words": [
+        "Resources"
+      ],
+      "region": "header",
+      "xpath": "//button[normalize-space()='Resources']",
+      "stability": "OK",
+      "pages": 63,
+      "seenOn": "https://roark.ai/"
+    },
+    {
+      "kind": "button",
+      "words": [
+        "Company"
+      ],
+      "region": "header",
+      "xpath": "//button[normalize-space()='Company']",
+      "stability": "OK",
+      "pages": 63,
+      "seenOn": "https://roark.ai/"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "tool": "suite-builder",
+  "version": "1.39.0",
+  "generator": {
+    "deterministic": true,
+    "models": "none"
+  },
+  "build": {
+    "commit": "8d71dd9ebb92c3ec89e4730eaf86c5498f14dcbb",
+    "branch": "main"
+  },
+  "framework": "playwright",
+  "generatedAt": "2026-12-20T04:06:25.404Z",
+  "command": "suite-builder build roark.ai",
+  "templates": "crawl/roark.ai.templates.json",
+  "crawl": "crawl/roark.ai.crawl.json",
+  "crawlFileSaved": "2026-12-20T04:06:22.987Z",
+  "pages": {
+    "ship": "all",
+    "crawl": "e4f79adc9670089a",
+    "signedIn": false,
+    "roles": []
+  },
+  "accounts": [
+    {
+      "role": "user",
+      "file": "secrets/user.login",
+      "environment": [
+        "SUITE_USER_USERNAME",
+        "SUITE_USER_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/user.login"
+    },
+    {
+      "role": "admin",
+      "file": "secrets/admin.login",
+      "environment": [
+        "SUITE_ADMIN_USERNAME",
+        "SUITE_ADMIN_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/admin.login"
+    }
+  ],
+  "classes": [
+    "audit"
+  ],
+  "flags": {},
+  "flagsBy": "1.39.0",
+  "flagsVersion": 1
+}

@@ -1,0 +1,357 @@
+{
+  "tool": "suite-builder",
+  "ledgerVersion": 1,
+  "entities": [
+    {
+      "id": "type:/",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "HomePage",
+      "patterns": [
+        "/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/dpa",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "DpaPage",
+      "patterns": [
+        "/dpa"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/customers",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "CustomersPage",
+      "patterns": [
+        "/customers"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/agents",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "AgentsPage",
+      "patterns": [
+        "/agents"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/evals",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "EvalsPage",
+      "patterns": [
+        "/evals"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/industries",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "IndustriesPage",
+      "patterns": [
+        "/industries"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/build",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "BuildPage",
+      "patterns": [
+        "/build"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/pricing",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "PricingPage",
+      "patterns": [
+        "/pricing"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/security",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "SecurityPage",
+      "patterns": [
+        "/security"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/partners",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "PartnersPage",
+      "patterns": [
+        "/partners"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/about",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "AboutPage",
+      "patterns": [
+        "/about"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/careers",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "CareersPage",
+      "patterns": [
+        "/careers"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/blog",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "BlogPage",
+      "patterns": [
+        "/blog"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/brand-kit",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "BrandKitPage",
+      "patterns": [
+        "/brand-kit"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/privacy",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "PrivacyPage",
+      "patterns": [
+        "/privacy"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/terms",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "TermsPage",
+      "patterns": [
+        "/terms"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/product/simulation",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "ProductSimulationPage",
+      "patterns": [
+        "/product/simulation"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/product/post-call-analysis",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "ProductPostCallAnalysisPage",
+      "patterns": [
+        "/product/post-call-analysis"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/product/human-review",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "ProductHumanReviewPage",
+      "patterns": [
+        "/product/human-review"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/product/self-improvement",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "ProductSelfImprovementPage",
+      "patterns": [
+        "/product/self-improvement"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/industries/*",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "IndustryPage",
+      "patterns": [
+        "/industries/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/blog/*",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "BlogPostPage",
+      "patterns": [
+        "/blog/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/careers/*",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "CareerPage",
+      "patterns": [
+        "/careers/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/customers/*",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "CustomerPage",
+      "patterns": [
+        "/customers/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/order-form",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "OrderFormPage",
+      "patterns": [
+        "/order-form"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/responsible-ai",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "ResponsibleAiPage",
+      "patterns": [
+        "/responsible-ai"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    },
+    {
+      "id": "type:/blog/how-to-test-retell-ai-voice-agents",
+      "kind": "page-type",
+      "introducedAt": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd",
+      "cls": "BlogHowToTestPage",
+      "patterns": [
+        "/blog/how-to-test-retell-ai-voice-agents"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "e4f79adc9670089ac73739d6983c0d8abe33c131cc28ddb2c01e7a058cce51fd"
+      }
+    }
+  ]
+}
